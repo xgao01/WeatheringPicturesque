@@ -1,0 +1,12 @@
+pandas
+numpy
+Pillow
+opencv-python
+imageio
+imageio-ffmpeg
+matplotlib
+seaborn
+beautifulsoup4
+lxml
+requests
+openpyxl
